@@ -1,0 +1,18 @@
+{
+  "name": "零点 ZERO-POINT · 数字典藏馆",
+  "short_name": "ZERO-POINT",
+  "description": "大硕鼠硬核拉力赛车长篇小说《零点（ZERO-POINT）》数字典藏馆：全球赛季路线、吉达 SS14 黑匣子、零环 1.0 实验、37 号纸杯与副驾挑战。",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0e1217",
+  "theme_color": "#0e1217",
+  "icons": [
+    {
+      "src": "/mark.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
