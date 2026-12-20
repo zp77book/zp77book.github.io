@@ -7,6 +7,13 @@ window.ZERO_MUSEUM = {
   copyrightRegNo: "",
   // Optional mirror download URL (http/https). Leave empty to hide.
   mirrorUrl: "",
+  // Reader guestbook / errata discussion board (external link only on user click).
+  discussionsUrl: "https://github.com/zp77book/zp77book.github.io/discussions",
+  // Optional errata email address (mailto:). Leave empty to hide.
+  errataEmail: "",
+  // Optional Cloudflare Web Analytics token. Leave empty for zero external requests.
+  // Only loaded when non-empty AND served over https:.
+  cloudflareAnalyticsToken: "",
   // Optional local voice clips relative to index.html. Put audio files under public/voices/.
   optionalVoiceClips: { m0000: "", m0200: "", m1240: "", m2638: "", m2908: "", m2929: "", m2932: "" }
 };
