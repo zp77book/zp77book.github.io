@@ -1,0 +1,12 @@
+// EPUB filename only. Leave empty to use the unique file in public/downloads at build time.
+window.ZERO_EPUB = "《零点（ZERO-POINT）》（精修完整版）.epub";
+window.ZERO_MUSEUM = {
+  // "cc" = CC BY-NC-ND 4.0, "reserved" = 保留所有权利 · 免费阅读
+  rights: "cc",
+  // Copyright registration number. Leave empty to display "著作权登记办理中".
+  copyrightRegNo: "",
+  // Optional mirror download URL (http/https). Leave empty to hide.
+  mirrorUrl: "",
+  // Optional local voice clips relative to index.html. Put audio files under public/voices/.
+  optionalVoiceClips: { m0000: "", m0200: "", m1240: "", m2638: "", m2908: "", m2929: "", m2932: "" }
+};
