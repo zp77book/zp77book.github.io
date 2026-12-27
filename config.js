@@ -2,8 +2,8 @@
 window.ZERO_EPUB = "《零点（ZERO-POINT）》（精修完整版）.epub";
 window.ZERO_MUSEUM = {
   // Official EPUB 3 package checksum & size (kept in sync with public/downloads/)
-  epubSha256: "bddd596a3a63bf32ce887219f30706a70debf6880970844c233ee192519cdb70",
-  epubSize: "986.83 KB",
+  epubSha256: "150abf1f9a79a69309dc6c78ef5cbfe7e795ea86776a5728c4fc7df53be26de4",
+  epubSize: "984.77 KB",
   // "reserved" = 保留所有权利 · 免费个人阅读（All Rights Reserved）
   rights: "reserved",
   // Copyright registration number. Leave empty to display "著作权登记办理中".
