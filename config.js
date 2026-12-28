@@ -1,19 +1,19 @@
 // Primary Chinese EPUB filename (kept for backward compatibility; overrides build-time default).
 window.ZERO_EPUB = "《零点（ZERO-POINT）》（精修完整版）.epub";
 window.ZERO_MUSEUM = {
-  // Official Chinese EPUB 3 package & canonical master (v8.2-public, synced with public/downloads/)
+  // Official Chinese EPUB 3 package & canonical master (v8.3-public, synced with public/downloads/)
   epubUrl: "downloads/《零点（ZERO-POINT）》（精修完整版）.epub",
-  epubSha256: "02bbdcc3db4c7b35828c2d411fe37f3828c19889ea3fa9264f4fda32aa7efe1d",
-  epubSize: "984.76 KB",
-  epubBytes: 1008393,
-  manuscriptSha256: "4159fd172bd07d668383dacd86a0674ed1b31899abccb7e4c803a5c00ca626ac",
-  // Official Complete English Edition EPUB 3 & canonical master (v8.2-public, synced with public/downloads/)
+  epubSha256: "72f28a33f6f32abec2d98d41314ccc76ec50196760ff825cbe531c558e58471d",
+  epubSize: "955.52 KB",
+  epubBytes: 978450,
+  manuscriptSha256: "349ce69e69bc831fe6c23ba24a0ac8f3202d9bc2b5672e4b883e2da5888f0166",
+  // Official Complete English Edition EPUB 3 & canonical master (v8.3-public, synced with public/downloads/)
   epubEnUrl: "downloads/ZERO-POINT (Complete English Edition).epub",
-  epubEnSha256: "53dddfc5a054b60276faea89ca7195f5d945180ec7d34985fff21443c3fd4271",
-  epubEnSize: "1.07 MB",
-  epubEnBytes: 1118856,
-  manuscriptEnSha256: "86bc209ed932043e9677f48b9c2b59fba0ed9d04530deb1a1fe3467c97169925",
-  epubEnWords: "256,158",
+  epubEnSha256: "de401f7906d658d2b3581bc181d31073e8c210b0203c059a369e2f32180d56ef",
+  epubEnSize: "1.04 MB",
+  epubEnBytes: 1088026,
+  manuscriptEnSha256: "d778131fb30cfae5b3948e92dce151be3994aaf63437d5cc675e85d6ee5e7519",
+  epubEnWords: "242,378",
   // "reserved" = 保留所有权利 · 免费个人阅读（All Rights Reserved）
   rights: "reserved",
   // Copyright registration number. Leave empty to display "著作权登记办理中".
